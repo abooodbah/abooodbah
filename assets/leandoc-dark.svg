@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 184" width="160" height="184" role="img" aria-label="LeanDoc, opens .docx files">
+<defs>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b212b"/><stop offset="1" stop-color="#11161d"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#3b82f6" stop-opacity=".30"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect x="4" y="4" width="152" height="176" rx="20"/></clipPath>
+</defs>
+<style>
+.icon{animation:rise .8s cubic-bezier(.2,.9,.3,1.2) 0.1s backwards}
+@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.icon{animation:none}}
+text{font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;text-anchor:middle}
+</style>
+<rect x="4" y="4" width="152" height="176" rx="20" fill="url(#card)"/>
+<g clip-path="url(#clip)"><circle cx="80" cy="64" r="78" fill="url(#glow)"/></g>
+<rect x="4.5" y="4.5" width="151" height="175" rx="19.5" fill="none" stroke="#30363d"/>
+<g class="icon"><svg x="40" y="24" width="80" height="80" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#1a1917"/><path d="M15 8h25l10 10v38H15z" fill="#faf9f7"/><path d="M40 8v10h10" fill="#e8e4dc"/><path d="M40 8v10h10" fill="none" stroke="#d5cfc3" stroke-width="2" stroke-linejoin="round"/><path d="M21 23h13" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linecap="round"/><path d="M21 32h23M21 38.5h23M21 45h16" fill="none" stroke="#1a1917" stroke-width="2.5" stroke-linecap="round"/></svg><rect x="40.5" y="24.5" width="79" height="79" rx="17" fill="none" stroke="#ffffff" stroke-opacity=".16"/></g>
+<text x="80" y="131" font-size="16" font-weight="600" fill="#f0f3f6">LeanDoc</text>
+<rect x="48.5" y="142" width="63.0" height="22" rx="11" fill="#1c2d4f"/>
+<text x="80" y="157.3" font-size="12.5" font-weight="600" fill="#93c5fd">.docx</text>
+</svg>
