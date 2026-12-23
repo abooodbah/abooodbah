@@ -3,11 +3,11 @@
 I make small, read-only desktop viewers for local files. Each one is free, MIT licensed, and works offline without telemetry.
 
 <p align="center">
-  <a href="https://abooodbah.github.io/leanmark/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanmark-dark.svg"><img src="assets/leanmark-light.svg" width="19%" alt="LeanMark, opens .md files"></picture></a>
-  <a href="https://abooodbah.github.io/leandoc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leandoc-dark.svg"><img src="assets/leandoc-light.svg" width="19%" alt="LeanDoc, opens .docx files"></picture></a>
-  <a href="https://abooodbah.github.io/leanrows/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanrows-dark.svg"><img src="assets/leanrows-light.svg" width="19%" alt="LeanRows, opens .csv files"></picture></a>
-  <a href="https://abooodbah.github.io/leanslides/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanslides-dark.svg"><img src="assets/leanslides-light.svg" width="19%" alt="LeanSlides, opens .pptx files"></picture></a>
-  <a href="https://abooodbah.github.io/leanbook/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanbook-dark.svg"><img src="assets/leanbook-light.svg" width="19%" alt="LeanBook, opens .epub files"></picture></a>
+  <a href="https://abooodbah.github.io/leanmark/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanmark-dark.svg"><img src="assets/leanmark-light.svg" width="18%" alt="LeanMark, opens .md files"></picture></a>
+  <a href="https://abooodbah.github.io/leandoc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leandoc-dark.svg"><img src="assets/leandoc-light.svg" width="18%" alt="LeanDoc, opens .docx files"></picture></a>
+  <a href="https://abooodbah.github.io/leanrows/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanrows-dark.svg"><img src="assets/leanrows-light.svg" width="18%" alt="LeanRows, opens .csv files"></picture></a>
+  <a href="https://abooodbah.github.io/leanslides/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanslides-dark.svg"><img src="assets/leanslides-light.svg" width="18%" alt="LeanSlides, opens .pptx files"></picture></a>
+  <a href="https://abooodbah.github.io/leanbook/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/leanbook-dark.svg"><img src="assets/leanbook-light.svg" width="18%" alt="LeanBook, opens .epub files"></picture></a>
 </p>
 
 - **[LeanMark](https://abooodbah.github.io/leanmark/)**: a Markdown viewer for Windows, Linux and macOS. GitHub-flavored Markdown and Mermaid diagrams render offline. [Store](https://apps.microsoft.com/detail/9MSS4WKJ22ZV) · [Source](https://github.com/abooodbah/leanmark)
